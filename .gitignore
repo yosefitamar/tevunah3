@@ -38,3 +38,6 @@ Thumbs.db
 
 # Amostras locais com dados pessoais (nunca versionar)
 /tmp/
+
+# Claude Code (config local)
+/.claude/
